@@ -11,6 +11,6 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
-    uses: dryvist/.github/.github/workflows/_release-please.yml@3bd2ec20b94a3d0d3e46d92694946074a227fb46 # main
+    uses: dryvist/.github/.github/workflows/_release-please.yml@766a495debfa181c7e0c9e969a49f59dd26b0ca4 # main
     secrets:
       GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY: ${{ secrets.GH_ACTION_RELEASE_PLEASE_PRIVATE_KEY }}
